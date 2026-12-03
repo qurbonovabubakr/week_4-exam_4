@@ -582,3 +582,139 @@
     }
 }
 
+.section5{
+    width: 100%;
+    background-color: #7967FF;
+    padding: 50 0 0 0px;
+}
+.y1{
+    max-width: 1200px;
+    margin: auto;
+}
+.y2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.y3{
+    width: 58%;
+    padding-bottom: 50px;
+}
+.y3 h2{
+    font-size: 34px;
+    color: white;
+    margin-bottom: 18px;
+}
+.y3 h2 span{
+    color: #ffd13b;
+}
+.y4{
+    font-size: 16px;
+    color: #e6e4ff;
+    margin-bottom: 35px;
+}
+.y5{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.y6{
+    width: 48%;
+}
+.y6 p{
+    font-size: 12px;
+    color: white;
+    margin-bottom: 10px;
+}
+.y6 input{
+    width: 250px;
+    background-color: white;
+    border: none;
+    padding: 18px 25px;
+    border-radius: 12px 35px 12px 35px;
+    font-size: 15px;
+    color: #363646;
+}
+.y7{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.y8{
+    width: 48%;
+    display: flex;
+    align-items: start;
+    gap: 8px;
+}
+.y8 i{
+    color: #c5c0ff;
+    font-size: 12px;
+    margin-top: 2px;
+}
+.y8 p{
+    font-size: 11px;
+    color: #c5c0ff;
+}
+.y7 button{
+    width: 300px;
+    background-color: #2DB77C;
+    color: #ffffff;
+    border: none;
+    padding:  15px 25px;
+    border-radius: 12px 35px 12px 35px;
+    font-size: 15px;
+    margin-right: 20px;
+}
+.y9{
+    width: 42%;
+}
+.y9 img{
+    width: 100%;
+    display: block;
+}
+@media (max-width: 500px){
+    .section5{
+        padding: 40px 0px 50px;
+    }
+    .y2{
+        flex-direction: column;
+    }
+    .y3{
+        width: 80%;
+    }
+    .y3 h2{
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    .y4{
+        font-size: 13px;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    .y5{
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 22px;
+    }
+    .y6{
+        width: 100%;
+    }
+    .y6 p{
+        font-size: 15px;
+    }
+    .y7{
+        flex-direction: column;
+        gap: 16px;
+    }
+    .y7 button, .y8{
+        width: 100%;
+    }
+    .y9{
+        display: none;
+    }
+}
+
