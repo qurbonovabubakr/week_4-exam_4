@@ -718,3 +718,124 @@
     }
 }
 
+.section6{
+    width: 100%;
+    background-color: #F5F4FF;
+    padding: 70px 0px 80px;
+}
+.u1{
+    max-width: 1200px;
+    margin: auto;
+}
+.u2{
+    text-align: center;
+    font-size: 32px;
+    color: #363646;
+    margin-bottom: 18px;
+}
+.u3{
+    text-align: center;
+    font-size: 15px;
+    color: #7d7d94;
+    margin-bottom: 50px;
+}
+.u4{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 45px;
+    justify-content: center;
+}
+.u5{
+    width: 15%;
+    background-color: #ffffff;
+    border-radius: 18px;
+    padding: 35px 25px;
+}
+.u5 img{
+    display: block;
+    margin: auto 40px;
+    height: 60px;
+    margin-bottom: 20px;
+}
+.u5 i{
+    font-size: 42px;
+    margin-bottom: 25px;
+    display: block;
+}
+.u6{
+    color: #ffd13b;
+}
+.u7{
+    color: #6355f6;
+}
+.u8{
+    color: #e86352;
+}
+.u9{
+     color: #2DB77C;
+}
+.u5 p{
+    font-size: 13px;
+    color: #555566;
+}
+.u10{
+    text-align: center;
+    font-size: 15px;
+    color: #7d7d94;
+    margin-bottom: 30px;
+}
+.u11{
+    display: flex;
+    justify-content: center;
+}
+.u11 button{
+    background-color: #e86352;
+    color: #ffffff;
+    border: none;
+    padding: 18px 45px;
+    border-radius: 12px 35px 12px 35px;
+    font-size: 15px;
+}
+@media (max-width: 500px) {
+    .section6{
+        padding: 40px 0px 50px;
+    }
+    .u2{
+       font-size: 22px; 
+       margin-bottom: 16px;
+    }
+    .u3{
+        font-size: 13px;
+        flex-direction: column;
+        margin-bottom: 12px;
+    }
+    .u4{
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 30px;
+        margin-left: 30px;
+    }
+    .u5{
+        width: 80%;
+        padding: 30px 18px;
+        text-align: center;
+    }
+    .u5 img{
+        margin: 0 auto 20px;
+    }
+    .u5 p{
+        text-align: center;
+        font-size: 13px;
+        width: 100%;
+        font-family: 'Montserrat' sans-serif;
+    }
+    .u10{
+        font-size: 15px;
+        margin-bottom: 22px;
+    }
+    .u11 button{
+        width: 90%;
+        padding: 18px 25px;
+    }
+}
